@@ -18,7 +18,7 @@ es = Elasticsearch("http://localhost:9200")
 
 
 # # Search: Print out all the details of the search response
-# response = es.search(index="kd-index", query={"match": {"content": "Pig"}})
+# response = es.search(index="kd-index", query={"match": {"content": "This"}})
 # print(response)
 
 
@@ -26,7 +26,7 @@ es = Elasticsearch("http://localhost:9200")
 # Search 
 response = es.search(
     index="kd-index",
-    query={"match": {"content": "Pig"}},
+    query={"match": {"content": "This"}},
     #For all documents in the index # query={"match_all": {}},
     size=1000  # Adjust size as needed
 )
