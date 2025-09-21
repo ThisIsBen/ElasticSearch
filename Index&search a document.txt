@@ -1,0 +1,5 @@
+Index a document
+curl -X POST http://localhost:9200/my-index/_doc/1 -H "Content-Type: application/json" -d "{\"title\": \"Hello Elasticsearch\", \"tags\": [\"search\", \"data\"]}"
+
+Search a document
+curl -X GET http://localhost:9200/my-index/_search -H "Content-Type: application/json" -d "{\"query\": {\"match\": {\"title\": \"Hello\"}}}"
